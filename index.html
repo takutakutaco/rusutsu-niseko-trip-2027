@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="app/globals.css?v=20261220">
+  <link rel="stylesheet" href="app/globals.css?v=20261220b">
 </head>
 <body>
 <main>
@@ -163,73 +163,82 @@
       </div>
 
       <aside class="return-plan" id="return-plan" aria-labelledby="return-plan-title">
-        <div class="return-head">
-          <div>
-            <span class="status-badge">PROVISIONAL TIMELINE · 暫定目安</span>
-            <h3 id="return-plan-title">2月14日（日）の帰路・空港タイムライン</h3>
-            <p>4名が一緒に移動する前提で、先に出発する東京組 18:00発 から逆算した暫定目安です（予約上のレンタカー返却時刻は 17:00）。</p>
+        <div class="return-aside">
+          <p class="eyebrow light">RETURN TIMELINE · 2.14 SUN</p>
+          <h3 id="return-plan-title">2月14日（日）の帰路目安</h3>
+          <p class="return-lead">4名一緒に移動する前提で、先に出発する東京組 18:00発 から逆算した暫定目安です。予約上のレンタカー返却時刻は 17:00。</p>
+
+          <div class="return-note">
+            <p>予約店には「早めの返却可否・返却所要時間・送迎運行間隔／乗車時間／降車場所」を確認予定。店舗到着からターミナルまで60分を超える場合は、その差だけ15:30より前倒しします。出発前に便時刻・受付締切を再確認してください（航空会社案内確認日：2026年12月12日）。</p>
+            <div class="return-note-links">
+              <a href="https://www.airdo.jp/departure/airport/chitose/" target="_blank" rel="noopener noreferrer">AIR DO 新千歳空港案内 ↗</a>
+              <a href="https://www.flypeach.com/lm/ai/airports/airportguide_domestic/cts" target="_blank" rel="noopener noreferrer">Peach 新千歳空港案内 ↗</a>
+            </div>
           </div>
-          <div class="return-target-pill">給油済 15:30 店舗着 → 16:30 空港着</div>
         </div>
 
-        <ol class="timeline">
-          <li class="is-warn">
-            <div class="tl-top">
-              <time datetime="2027-02-14T15:30+09:00">15:30</time>
-              <span class="tl-tag">暫定目標</span>
+        <ol class="return-timeline">
+          <li class="is-accent">
+            <time datetime="2027-02-14T15:30+09:00">15:30</time>
+            <div class="rt-body">
+              <div class="rt-title">
+                <strong>レンタカー新千歳空港店 着</strong>
+                <span class="rt-meta is-accent">暫定</span>
+              </div>
+              <p>給油と札幌からの雪道移動は15:30より前に見込む。予約上の返却時刻は17:00。</p>
             </div>
-            <strong>レンタカー新千歳空港店 着</strong>
-            <span>給油と札幌からの雪道移動は15:30より前に見込む。予約上の返却時刻は17:00。</span>
-          </li>
-          <li class="is-key">
-            <div class="tl-top">
-              <time datetime="2027-02-14T16:30+09:00">16:30</time>
-              <span class="tl-tag">目標</span>
-            </div>
-            <strong>新千歳空港 国内線ターミナル 着</strong>
-            <span>返却・精算15分＋送迎待ち20分＋乗車25分＝計60分を仮配分。東京組18:00発の90分前。</span>
           </li>
           <li>
-            <div class="tl-top">
-              <time datetime="2027-02-14T17:20+09:00">17:20–18:20</time>
-              <span class="tl-tag">OSAKA</span>
+            <time datetime="2027-02-14T16:30+09:00">16:30</time>
+            <div class="rt-body">
+              <div class="rt-title">
+                <strong>新千歳空港 国内線ターミナル 着</strong>
+                <span class="rt-meta">目標</span>
+              </div>
+              <p>返却・精算15分＋送迎待ち20分＋乗車25分＝計60分を仮配分。東京組18:00発の90分前。</p>
             </div>
-            <strong>Peach MM114 チェックイン・手荷物預け</strong>
-            <span>国内線2階北で預け荷物1個を預ける。受付開始後に早めに手続きを進める。</span>
           </li>
-          <li class="is-key">
-            <div class="tl-top">
-              <time datetime="2027-02-14T18:00+09:00">18:00</time>
-              <span class="tl-tag">TOKYO 発</span>
+          <li>
+            <time datetime="2027-02-14T17:20+09:00">17:20–18:20</time>
+            <div class="rt-body">
+              <div class="rt-title">
+                <strong>Peach MM114 チェックイン・手荷物預け</strong>
+                <span class="rt-meta">大阪組</span>
+              </div>
+              <p>国内線2階北で預け荷物1個を預ける。受付開始後に早めに手続きを進める。</p>
             </div>
-            <strong>AIR DO HD032 出発</strong>
-            <span>新千歳空港 → 羽田空港（19:35着）。預け荷物があれば先に預けて保安検査場へ。</span>
           </li>
-          <li class="is-warn">
-            <div class="tl-top">
-              <time datetime="2027-02-14T18:25+09:00">18:25 まで</time>
-              <span class="tl-tag">締切</span>
+          <li>
+            <time datetime="2027-02-14T18:00+09:00">18:00</time>
+            <div class="rt-body">
+              <div class="rt-title">
+                <strong>AIR DO HD032 出発</strong>
+                <span class="rt-meta">東京組</span>
+              </div>
+              <p>新千歳空港 → 羽田空港（19:35着）。預け荷物があれば先に預けて保安検査場へ。</p>
             </div>
-            <strong>大阪組 保安検査場A 通過</strong>
-            <span>手荷物預け締切（18:20）と5分差のため、余裕を持って検査場を通過する。</span>
           </li>
-          <li class="is-key">
-            <div class="tl-top">
-              <time datetime="2027-02-14T18:50+09:00">18:50</time>
-              <span class="tl-tag">OSAKA 発</span>
+          <li class="is-accent">
+            <time datetime="2027-02-14T18:25+09:00">18:25 まで</time>
+            <div class="rt-body">
+              <div class="rt-title">
+                <strong>大阪組 保安検査場A 通過</strong>
+                <span class="rt-meta is-accent">締切</span>
+              </div>
+              <p>手荷物預け締切（18:20）と5分差のため、余裕を持って検査場を通過する。</p>
             </div>
-            <strong>Peach MM114 出発</strong>
-            <span>新千歳空港 国内線ターミナル → 関西空港 第2ターミナル（21:15着）。</span>
+          </li>
+          <li>
+            <time datetime="2027-02-14T18:50+09:00">18:50</time>
+            <div class="rt-body">
+              <div class="rt-title">
+                <strong>Peach MM114 出発</strong>
+                <span class="rt-meta">大阪組</span>
+              </div>
+              <p>新千歳空港 国内線ターミナル → 関西空港 第2ターミナル（21:15着）。</p>
+            </div>
           </li>
         </ol>
-
-        <div class="return-note">
-          <p>予約店には「早めの返却可否・返却所要時間・送迎運行間隔／乗車時間／降車場所」を確認予定。店舗到着からターミナルまで60分を超える場合は、その差だけ15:30より前倒しします。出発前に便時刻・受付締切を再確認してください（航空会社案内確認日：2026年12月12日）。</p>
-          <div class="return-note-links">
-            <a href="https://www.airdo.jp/departure/airport/chitose/" target="_blank" rel="noopener noreferrer">AIR DO 新千歳空港案内 ↗</a>
-            <a href="https://www.flypeach.com/lm/ai/airports/airportguide_domestic/cts" target="_blank" rel="noopener noreferrer">Peach 新千歳空港案内 ↗</a>
-          </div>
-        </div>
       </aside>
     </div>
   </section>
