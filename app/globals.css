@@ -640,6 +640,10 @@ input:focus-visible {
   color: #fbbf24;
 }
 
+.return-timeline li.is-sync time {
+  color: var(--ice-soft);
+}
+
 .rt-body {
   position: relative;
   padding-left: 20px;
@@ -658,6 +662,10 @@ input:focus-visible {
 
 .return-timeline li.is-accent .rt-body::before {
   background: #fbbf24;
+}
+
+.return-timeline li.is-sync .rt-body::before {
+  background: var(--ice-soft);
 }
 
 .return-timeline li:not(:last-child) .rt-body::after {
@@ -693,6 +701,10 @@ input:focus-visible {
 
 .rt-meta.is-accent {
   color: #fbbf24;
+}
+
+.rt-meta.is-sync {
+  color: var(--ice-soft);
 }
 
 .rt-body p {
